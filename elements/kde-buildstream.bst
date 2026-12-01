@@ -7,7 +7,7 @@ sources:
 - kind: git_repo
   url: invent:sitter/kde-buildstream.git
   track: master
-  ref: 9dffa0d9d82435306ae67b5ed7bbd98a65d1ff6c
+  ref: a1e06fdb0d44b962a2c58339f831efff62bf974b
 
 config:
   overrides:
