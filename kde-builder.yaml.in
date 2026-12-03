@@ -132,6 +132,8 @@ global:
   # Work around https://invent.kde.org/sdk/kde-builder/-/issues/197
   - kde-vdg-extras
 
+  - kwrited
+
   # Old themes/sounds – KDE Linux focuses on modern appearance
   - oxygen
   - oxygen-icons
