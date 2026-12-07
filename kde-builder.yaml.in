@@ -175,6 +175,9 @@ include ${build-configs-dir}/kde6.yaml: ""
 override discover:
     cmake-options: -DBUILD_SystemdSysupdateBackend=ON
 
+override kde-gtk-config:
+    cmake-options: -DBUILD_GTK4_PREVIEW=OFF
+
 override kdoctools:
     cmake-options: -DDocBookXSL_DIR=/usr/share/xml/docbook/xml/xsl-stylesheets/ -DDTD_PATH_LIST=/usr/share/xml/docbook/xml-dtd/4.5/
 
