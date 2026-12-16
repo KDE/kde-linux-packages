@@ -90,7 +90,7 @@ mkfs.erofs -zzstd -C65536 -Efragments,ztailpacking --tar=f \
 zstd --rm --threads="$(nproc)" upload/artifacts/debug.tar \
     -o upload/artifacts/debug.tar.zst
 
-tar --directory=tree/install --create \
+tar --directory=tree/install --create --owner=0 --group=0 --numeric-owner \
     --file=upload/artifacts/install.tar.zst --zstd .
 
 if [ ! -f /.dockerenv ]; then
